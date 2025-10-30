@@ -1,0 +1,24 @@
+.fondo_rojo{
+    background: red;
+}
+.fondo_verde{
+    background: green;
+}
+.texto_blanco{
+    color: white;
+}
+.alto_50{
+    height: 50px;
+}
+.ancho_50{
+    width: 50%;
+}
+.texto-mediano{
+    font-size: medium;
+}
+.texto_grande{
+    font-size: larger;
+}
+.texto_pequeño{
+    font-size: small;
+}
